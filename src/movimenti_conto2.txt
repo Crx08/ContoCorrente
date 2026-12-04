@@ -1,0 +1,21 @@
+Apertura conto conto2 saldo iniziale: 3000
+Jabed visualizza saldo: 3000
+Jabed visualizza saldo: 3000
+Jabed visualizza saldo: 3000
+Jabed preleva 350 saldo: 2650
+Matteo versa 400 saldo: 3050
+Matteo visualizza saldo: 3050
+Matteo visualizza saldo: 3050
+Matteo visualizza saldo: 3050
+Matteo versa 50 saldo: 3100
+Matteo preleva 350 saldo: 2750
+Matteo preleva 350 saldo: 2400
+Jabed preleva 500 saldo: 1900
+Jabed versa 100 saldo: 2000
+Jabed preleva 50 saldo: 1950
+Jabed preleva 250 saldo: 1700
+Jabed visualizza saldo: 1700
+Jabed versa 500 saldo: 2200
+Matteo visualizza saldo: 2200
+Matteo versa 500 saldo: 2700
+Matteo versa 100 saldo: 2800

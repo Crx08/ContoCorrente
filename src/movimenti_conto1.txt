@@ -1,0 +1,31 @@
+Apertura conto conto1 saldo iniziale: 50000
+Giovanni versa 450 saldo: 50450
+Giovanni versa 150 saldo: 50600
+Giovanni preleva 150 saldo: 50450
+Giovanni preleva 50 saldo: 50400
+Giovanni visualizza saldo: 50400
+Giovanni preleva 500 saldo: 49900
+Giovanni versa 150 saldo: 50050
+Giovanni visualizza saldo: 50050
+Giovanni versa 250 saldo: 50300
+Giovanni versa 400 saldo: 50700
+Matteo versa 500 saldo: 51200
+Matteo preleva 300 saldo: 50900
+Gabriele preleva 250 saldo: 50650
+Gabriele versa 350 saldo: 51000
+Gabriele versa 100 saldo: 51100
+Gabriele visualizza saldo: 51100
+Gabriele preleva 500 saldo: 50600
+Gabriele visualizza saldo: 50600
+Gabriele versa 300 saldo: 50900
+Gabriele preleva 400 saldo: 50500
+Gabriele preleva 450 saldo: 50050
+Gabriele versa 450 saldo: 50500
+Matteo versa 200 saldo: 50700
+Matteo versa 450 saldo: 51150
+Matteo preleva 400 saldo: 50750
+Matteo visualizza saldo: 50750
+Matteo visualizza saldo: 50750
+Matteo preleva 150 saldo: 50600
+Matteo preleva 100 saldo: 50500
+Matteo visualizza saldo: 50500
